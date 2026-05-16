@@ -48,7 +48,7 @@ class AppTheme {
       ),
 
       // ✅ Cards visible in both light & dark
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: cardBg,
         surfaceTintColor: Colors.transparent, // prevents weird tinting in dark mode
         elevation: scheme.brightness == Brightness.dark ? 0 : 1,
@@ -68,7 +68,7 @@ class AppTheme {
       ),
 
       // ✅ Tab highlight visible (Dashboard tabs)
-      tabBarTheme: TabBarTheme(
+      tabBarTheme: TabBarThemeData(
         labelColor: selected,
         unselectedLabelColor: unselected,
         indicator: UnderlineTabIndicator(
